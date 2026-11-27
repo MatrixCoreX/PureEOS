@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-27T03:18:16.027389+00:00",
+  "user_request": "帮我把节点补回25个,方便演示多节点轮岗",
+  "target_eligible_BPs": 25,
+  "initial_eligible_BPs": 21,
+  "maximum_new_identities": 4,
+  "old_owned_banned_identities": [
+    "openaimodels",
+    "anthropiclab",
+    "genevacernai",
+    "stabilityhub"
+  ],
+  "maximum_AIC_debit": "56004.0000",
+  "bank": "civicbankers",
+  "funding": "Existing hot TEST bank only; no issuance, treasury, unrelated account funds or authorities",
+  "sequential": true,
+  "normal_automatic_policy_unchanged": true,
+  "per_stage_original_health_guards_retained": true,
+  "no_completed_job_or_signed_packet_replay": true
+}

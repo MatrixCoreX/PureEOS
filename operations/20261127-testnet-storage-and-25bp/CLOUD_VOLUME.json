@@ -1,0 +1,23 @@
+{
+  "status": "PASS_ONE_VOLUME_LIVE_ATTACHED",
+  "utc": "2026-11-27T02:44:04.044948+00:00",
+  "instance_id": "d6daadff-285c-4074-ba1b-edd6660f1021",
+  "volume": {
+    "id": "a6771134-c672-4cdd-8442-cef2f2da22ee",
+    "label": "pureeos-testnet-storage-20261127-r1",
+    "region": "man",
+    "size_gb": 80,
+    "block_type": "storage_opt",
+    "status": "active",
+    "attached_to_instance": "d6daadff-285c-4074-ba1b-edd6660f1021",
+    "cost": 2,
+    "date_created": "2026-11-27T02:44:03+00:00",
+    "mount_id": "man-a6771134c6724c"
+  },
+  "monthly_USD": 2.0,
+  "create_attempts": 1,
+  "original_volumes_untouched": true,
+  "attached_utc": "2026-11-27T02:45:07.526031+00:00",
+  "attach_attempts": 1,
+  "live_attach": true
+}

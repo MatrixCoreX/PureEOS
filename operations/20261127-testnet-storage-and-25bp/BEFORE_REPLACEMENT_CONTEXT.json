@@ -1,0 +1,415 @@
+{
+  "utc": "2026-11-27T02:30:44.379757+00:00",
+  "context": {
+    "eligible": 21,
+    "policy_count": 21,
+    "threshold": 15,
+    "recent": 21,
+    "head_age": 0.270766,
+    "LIB_age": 1.270774,
+    "all_running": true,
+    "RAM": 2797056000,
+    "swap_free": 44490366976,
+    "disk": 16903213056,
+    "bank_units": 1379780158,
+    "cpu_pressure60": 82.94
+  },
+  "admission": "WAIT_HOST_HEADROOM",
+  "spending": {
+    "daily_jobs": 0,
+    "daily_units": 0,
+    "total_units": 140010000,
+    "since_last": 582490.150184
+  },
+  "pending_owned_retirements": [
+    {
+      "owner": "anthropiclab",
+      "ban_block_id": "001d40c5c4db30a2c08b3dc90c2f96f6cdb75fc280fc39a61a4e0a9e3a08588b",
+      "ban_block_num": 1917125
+    },
+    {
+      "owner": "genevacernai",
+      "ban_block_id": "001dceb586f0f7d4a0a8f6b8c90f08cb2b24048aa760e5119a2d5d182a1b368c",
+      "ban_block_num": 1953461
+    },
+    {
+      "owner": "stabilityhub",
+      "ban_block_id": "0027f0a840ea378170d461b235daf50813f02e24f59c12964679ea69410900e7",
+      "ban_block_num": 2617512
+    },
+    {
+      "owner": "openaimodels",
+      "ban_block_id": "001a12e40660ffc11e2a307e07c88edca59444df6a934ae5d9efcce8e8fa7710",
+      "ban_block_num": 1708772
+    }
+  ],
+  "registered_count": 48,
+  "banned_count": 26,
+  "banned_rows": [
+    {
+      "owner": "alibabacloud",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 649909
+    },
+    {
+      "owner": "anthropiclab",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1917125
+    },
+    {
+      "owner": "baiduaiworks",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 112526
+    },
+    {
+      "owner": "berlintucomp",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1291734
+    },
+    {
+      "owner": "berlintulabs",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 305298
+    },
+    {
+      "owner": "bostonmiteng",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1196745
+    },
+    {
+      "owner": "bostonmitlab",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 297865
+    },
+    {
+      "owner": "deepmindlabs",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 633565
+    },
+    {
+      "owner": "deepseekcore",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1291734
+    },
+    {
+      "owner": "genevacernai",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1953461
+    },
+    {
+      "owner": "londonturing",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 105792
+    },
+    {
+      "owner": "minimaxcloud",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 971205
+    },
+    {
+      "owner": "moonshotlabs",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1279410
+    },
+    {
+      "owner": "nvidiaclouds",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 320165
+    },
+    {
+      "owner": "openaiclouds",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 650821
+    },
+    {
+      "owner": "openaimodels",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1708772
+    },
+    {
+      "owner": "pariscnrslab",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 109591
+    },
+    {
+      "owner": "singaporentu",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 100247
+    },
+    {
+      "owner": "stabilityhub",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 2617512
+    },
+    {
+      "owner": "sydneyunswai",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 561673
+    },
+    {
+      "owner": "sydneyunswcs",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 1472760
+    },
+    {
+      "owner": "tencentcloud",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 308982
+    },
+    {
+      "owner": "tokyoaistlab",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 105899
+    },
+    {
+      "owner": "tokyorikenai",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 100076
+    },
+    {
+      "owner": "zurichethlab",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 340035
+    },
+    {
+      "owner": "zurichethnet",
+      "banned": 1,
+      "zero_windows": 3,
+      "ban_final_block": 900100
+    }
+  ],
+  "maintenance": [
+    {
+      "owner": "montrealmila",
+      "state": 2,
+      "requested_slot": 1694404386,
+      "effective_slot": 1694404386,
+      "effective_block": 56840,
+      "resumed_slot": 0
+    }
+  ],
+  "mapped_count": 25,
+  "banned_mapped_storage": [
+    {
+      "name": "anthropiclab",
+      "ban_block": 1917125,
+      "unit": "pureeos-devnet-bp-anthropiclab-20261105.service",
+      "service": {
+        "MainPID": "0",
+        "ActiveState": "inactive"
+      },
+      "paths": {
+        "data_dir": {
+          "path": "/opt/pureeos-devnet-20261105-r1/bps/anthropiclab/data",
+          "exists": true,
+          "symlink": false,
+          "children": [
+            {
+              "name": "finalizers",
+              "is_directory": true,
+              "symlink": false,
+              "allocated_bytes": null
+            }
+          ]
+        },
+        "config_dir": {
+          "path": "/opt/pureeos-devnet-20261105-r1/bps/anthropiclab/config",
+          "exists": true,
+          "symlink": false,
+          "children": []
+        }
+      },
+      "retirement_receipt": {
+        "status": "PASS_PERMANENT_BAN_STOPPED_BLOCKS_CONFIG_DELETED",
+        "utc": "2026-11-20T03:46:43.607228+00:00",
+        "owner": "anthropiclab",
+        "ban_block_id": "001d40c5c4db30a2c08b3dc90c2f96f6cdb75fc280fc39a61a4e0a9e3a08588b",
+        "server_only_private_keys_and_safety_retained": true
+      }
+    },
+    {
+      "name": "genevacernai",
+      "ban_block": 1953461,
+      "unit": "pureeos-bp-demo-genevacernai-20261105.service",
+      "service": {
+        "MainPID": "0",
+        "ActiveState": "inactive"
+      },
+      "paths": {
+        "data_dir": {
+          "path": "/opt/pureeos-bp-demo-six-20261105-r1/nodes/genevacernai/data-checkpoint",
+          "exists": true,
+          "symlink": false,
+          "children": [
+            {
+              "name": "finalizers",
+              "is_directory": true,
+              "symlink": false,
+              "allocated_bytes": null
+            }
+          ]
+        },
+        "config_dir": {
+          "path": "/opt/pureeos-bp-demo-six-20261105-r1/nodes/genevacernai/config",
+          "exists": true,
+          "symlink": false,
+          "children": []
+        }
+      },
+      "retirement_receipt": {
+        "status": "PASS_PERMANENT_BAN_STOPPED_BLOCKS_CONFIG_DELETED",
+        "utc": "2026-11-20T08:49:54.732156+00:00",
+        "owner": "genevacernai",
+        "ban_block_id": "001dceb586f0f7d4a0a8f6b8c90f08cb2b24048aa760e5119a2d5d182a1b368c",
+        "server_only_private_keys_and_safety_retained": true
+      }
+    },
+    {
+      "name": "stabilityhub",
+      "ban_block": 2617512,
+      "unit": "pureeos-devnet-bp-stabilityhub-20261105.service",
+      "service": {
+        "MainPID": "0",
+        "ActiveState": "inactive"
+      },
+      "paths": {
+        "data_dir": {
+          "path": "/opt/pureeos-devnet-20261105-r1/bps/stabilityhub/data",
+          "exists": true,
+          "symlink": false,
+          "children": [
+            {
+              "name": "finalizers",
+              "is_directory": true,
+              "symlink": false,
+              "allocated_bytes": null
+            }
+          ]
+        },
+        "config_dir": {
+          "path": "/opt/pureeos-devnet-20261105-r1/bps/stabilityhub/config",
+          "exists": true,
+          "symlink": false,
+          "children": []
+        }
+      },
+      "retirement_receipt": {
+        "status": "PASS_PERMANENT_BAN_STOPPED_BLOCKS_CONFIG_DELETED",
+        "utc": "2026-11-24T05:04:04.471140+00:00",
+        "owner": "stabilityhub",
+        "ban_block_id": "0027f0a840ea378170d461b235daf50813f02e24f59c12964679ea69410900e7",
+        "server_only_private_keys_and_safety_retained": true
+      }
+    },
+    {
+      "name": "openaimodels",
+      "ban_block": 1708772,
+      "unit": "pureeos-bp-replacement-openaimodels-20261111.service",
+      "service": {
+        "MainPID": "0",
+        "ActiveState": "inactive"
+      },
+      "paths": {
+        "data_dir": {
+          "path": "/opt/pureeos-testnet-new-ban-20261111-r1/nodes/openaimodels/data",
+          "exists": true,
+          "symlink": false,
+          "children": [
+            {
+              "name": "finalizers",
+              "is_directory": true,
+              "symlink": false,
+              "allocated_bytes": null
+            }
+          ]
+        },
+        "config_dir": {
+          "path": "/opt/pureeos-testnet-new-ban-20261111-r1/nodes/openaimodels/config",
+          "exists": true,
+          "symlink": false,
+          "children": []
+        }
+      },
+      "retirement_receipt": {
+        "status": "PASS_PERMANENT_BAN_STOPPED_BLOCKS_CONFIG_DELETED",
+        "utc": "2026-11-18T22:48:51.402084+00:00",
+        "owner": "openaimodels",
+        "ban_block_id": "001a12e40660ffc11e2a307e07c88edca59444df6a934ae5d9efcce8e8fa7710",
+        "server_only_private_keys_and_safety_retained": true
+      }
+    }
+  ],
+  "chain": {
+    "chain_id": "09f10e504b67f8c6fd519c8d310c8285172c1c603461d97e612ba0f6380de532",
+    "head": 3117513,
+    "LIB": 3117511,
+    "head_age": -0.120172,
+    "LIB_age": 0.879834,
+    "policy_count": 21,
+    "threshold": 15,
+    "recent_strong": 21
+  },
+  "journal_summary": {
+    "record_count": 297,
+    "first": {
+      "status": "WAIT_HOST_HEADROOM",
+      "utc": "2026-11-27T02:29:24.736923+00:00",
+      "eligible": 21,
+      "bank_units": 1379780158,
+      "required_bank_units": 145010000,
+      "CPU_pressure_avg60": 82.88
+    },
+    "last": {
+      "status": "WAIT_HOST_HEADROOM",
+      "utc": "2026-11-26T10:32:32.014528+00:00",
+      "eligible": 21,
+      "bank_units": 1379780158,
+      "required_bank_units": 145010000,
+      "CPU_pressure_avg60": 84.12
+    },
+    "counts": {
+      "WAIT_HOST_HEADROOM": 297
+    },
+    "by_day": {
+      "2026-11-27": {
+        "WAIT_HOST_HEADROOM": 47
+      },
+      "2026-11-26": {
+        "WAIT_HOST_HEADROOM": 250
+      }
+    },
+    "transitions": [
+      {
+        "utc": "2026-11-27T02:29:24.736923+00:00",
+        "status": "WAIT_HOST_HEADROOM",
+        "eligible": 21,
+        "CPU_pressure_avg60": 82.88
+      }
+    ]
+  }
+}

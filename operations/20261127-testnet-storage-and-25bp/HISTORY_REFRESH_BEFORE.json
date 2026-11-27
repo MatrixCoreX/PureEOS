@@ -1,0 +1,108 @@
+{
+  "utc": "2026-11-27T03:47:55.398720+00:00",
+  "cluster_uuid": "ag6S6LYPT2e7uY50dVLxKA",
+  "indices": {
+    "aic-block-v1": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "2",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-action-v1-000001": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-key-history-v1": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "1",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-action-v1-000002": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-delta-v1-000003": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-delta-v1-000004": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-delta-v1-000001": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-delta-v1-000002": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-action-v1-000003": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-action-v1-000004": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "4",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    },
+    "aic-abi-v1": {
+      "settings": {
+        "index.number_of_replicas": "0",
+        "index.number_of_shards": "2",
+        "index.refresh_interval": "1s"
+      },
+      "defaults": {}
+    }
+  },
+  "document_counts": {
+    "aic-block-v1": 3126767,
+    "aic-action-v1-000001": 1018610,
+    "aic-key-history-v1": 119,
+    "aic-action-v1-000002": 1000292,
+    "aic-delta-v1-000003": 7160010,
+    "aic-delta-v1-000004": 917834,
+    "aic-delta-v1-000001": 7165280,
+    "aic-delta-v1-000002": 7115765,
+    "aic-action-v1-000003": 1000000,
+    "aic-action-v1-000004": 126875,
+    "aic-abi-v1": 16
+  },
+  "desired_refresh": "5s"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS_EXACT_OUTPUT_AND_GAP_REJECTION",
+  "checks": [
+    [
+      "normal_ties_future",
+      "24h"
+    ],
+    [
+      "normal_ties_future",
+      "all_time"
+    ],
+    [
+      "empty",
+      "24h"
+    ],
+    [
+      "empty",
+      "all_time"
+    ],
+    [
+      "gap",
+      "24h"
+    ],
+    [
+      "gap",
+      "all_time"
+    ]
+  ]
+}

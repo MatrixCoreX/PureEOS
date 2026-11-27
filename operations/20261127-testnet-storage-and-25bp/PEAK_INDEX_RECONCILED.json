@@ -1,0 +1,14 @@
+{
+  "status": "PASS_READONLY_POSITIVE_INDEX_RECONCILIATION",
+  "original_peak_unchanged": true,
+  "initial_assertion_reason": "Index created successfully and peak matched, but SQLite selected the primary height range instead of the ordering index; query shape corrected and qualified separately",
+  "production_query_plan": [
+    [
+      5,
+      0,
+      0,
+      "SCAN blocks USING INDEX block_peak_receipts_height_20261127"
+    ]
+  ],
+  "no_duplicate_index_creation": true
+}

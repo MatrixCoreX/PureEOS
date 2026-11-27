@@ -1,0 +1,40 @@
+{
+  "status": "PASS_TEST_HISTORY_REFRESH_5SEC_NO_DATA_OR_SHARD_CHANGE",
+  "utc": "2026-11-27T04:05:03.239982+00:00",
+  "changed_indices": [],
+  "index_count": 11,
+  "refresh_seconds": 5,
+  "prior_refresh_seconds": 1,
+  "changed_templates": [],
+  "document_counts_before": {
+    "aic-block-v1": 3128822,
+    "aic-action-v1-000001": 1018610,
+    "aic-key-history-v1": 119,
+    "aic-action-v1-000002": 1000292,
+    "aic-delta-v1-000003": 7160010,
+    "aic-delta-v1-000004": 932439,
+    "aic-delta-v1-000001": 7165280,
+    "aic-delta-v1-000002": 7115765,
+    "aic-action-v1-000003": 1000000,
+    "aic-action-v1-000004": 128930,
+    "aic-abi-v1": 16
+  },
+  "document_counts_after": {
+    "aic-block-v1": 3128822,
+    "aic-action-v1-000001": 1018610,
+    "aic-key-history-v1": 119,
+    "aic-action-v1-000002": 1000292,
+    "aic-delta-v1-000003": 7160010,
+    "aic-delta-v1-000004": 932439,
+    "aic-delta-v1-000001": 7165280,
+    "aic-delta-v1-000002": 7115765,
+    "aic-action-v1-000003": 1000000,
+    "aic-action-v1-000004": 128930,
+    "aic-abi-v1": 16
+  },
+  "cluster_health": "green",
+  "shards_and_replicas_unchanged": true,
+  "credential_exported": false,
+  "native_services_restarted": false,
+  "search_visibility_tradeoff": "New indexed records may take up to5seconds before search refresh; native block/transaction processing unchanged"
+}

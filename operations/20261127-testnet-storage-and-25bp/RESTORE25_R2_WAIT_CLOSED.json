@@ -1,0 +1,10 @@
+{
+  "status": "PASS_R2_STOPPED_UNDER_NATIVE_LOCK_AT_CPU_WAIT_NO_STAGE_OR_PACKET_CHANGE",
+  "utc": "2026-11-27T03:51:25.682300+00:00",
+  "pending_job": {
+    "id": "stabilityhub-2f607d875c393a44",
+    "name": "stabilityh11",
+    "stage": "FUNDED"
+  },
+  "reason": "Every5second full trust/systemctl checks during CPU wait consumed measurable host CPU; use raw PSI and30second idle wait,15second actual progress polling. Reuse all four exact original jobs; completed jobs skipped; original per-step guards unchanged."
+}

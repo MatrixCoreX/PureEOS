@@ -1,0 +1,5 @@
+{
+  "status": "PASS_ORIGINAL_FINANCIAL_STATE_MACHINE_EXACT",
+  "suffix_SHA256": "87a975826b18a000ab439d676063c06c89bd0e9a8ecc2dc29d22bfda87987cdd",
+  "only_change": "Qualified verified cold checkpoint with30GiB root reserve may start sequential restore while remaining cold archive continues; no financial/health/receipt/budget behavior changed"
+}

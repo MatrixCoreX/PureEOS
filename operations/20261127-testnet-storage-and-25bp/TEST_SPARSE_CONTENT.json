@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": [
+    "same logical bytes with different zero allocation match",
+    "one changed nonzero byte rejected",
+    "trailing zero length change rejected",
+    "all-hole and allocated-zero content match"
+  ]
+}

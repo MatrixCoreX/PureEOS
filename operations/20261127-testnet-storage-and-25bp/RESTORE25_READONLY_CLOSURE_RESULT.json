@@ -1,0 +1,11 @@
+{
+  "status": "PASS_SAME_ORIGINAL_ID_CLOSED_NO_NEW_FINANCIAL_ACTION",
+  "receipt": {
+    "transaction_id": "0ce384538c5344706bfa4f8397d3b957ab6ccad2744f01260f28696b600463a4",
+    "block_num": 3127357,
+    "block_id": "002fb83db619f3c4249c20aad2d1e6875662f4d64519106f41932df030d41918"
+  },
+  "zero_new_signatures": true,
+  "zero_new_broadcasts": true,
+  "timer_active": true
+}

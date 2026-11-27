@@ -1,0 +1,39 @@
+{
+  "status": "OBSERVING_REAL_ROTATION",
+  "samples": 96,
+  "new_producers_seen": {
+    "openaimode11": {
+      "block_num": 3127749,
+      "block_id": "002fb9c5924a1c94c771cc1c051dc6400fcb569e4591f4b6e7581ca934d2947a",
+      "timestamp": "2026-11-27T03:56:04.500"
+    },
+    "anthropicl11": {
+      "block_num": 3127838,
+      "block_id": "002fba1e6f10ec3bddce2ea34897adb11aa416ab7df24812e5c5980835982c6c",
+      "timestamp": "2026-11-27T03:56:49.000"
+    }
+  },
+  "active_schedule_versions": [
+    3174,
+    3175,
+    3176
+  ],
+  "latest": {
+    "utc": "2026-11-27T04:04:08.124330+00:00",
+    "head": 3128716,
+    "LIB": 3128713,
+    "producer": "minimaxaihub",
+    "eligible": 25,
+    "policy_count": 21,
+    "threshold": 15,
+    "recent": 21,
+    "head_age": 0.541062,
+    "LIB_age": 1.54107,
+    "all_running": true,
+    "RAM": 3614167040,
+    "swap_free": 51760140288,
+    "disk": 35088805888,
+    "bank_units": 819740158,
+    "cpu_pressure60": 91.36
+  }
+}

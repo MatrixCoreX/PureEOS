@@ -1,0 +1,15 @@
+{
+  "status": "PASS_R1_STOPPED_DURING_READONLY_HASH_SOURCE_UNTOUCHED",
+  "utc": "2026-11-27T03:11:06.731334+00:00",
+  "prior_phase": {
+    "index": 2,
+    "source": "/opt/pureeos-keynet-20261103-r2/bps",
+    "destination": "/srv/pureeos-testnet-storage/cold/pureeos-keynet-20261103-r2/bps",
+    "phase": "HASHING_SOURCE",
+    "utc": "2026-11-27T02:56:27.048127+00:00",
+    "completed": 1
+  },
+  "reason": "101GB logical sparse tree only2.56GiB allocated; canonical nonzero chunk hashing avoids scanning guaranteed filesystem holes",
+  "completed_tree_count": 1,
+  "r1_source_retained": true
+}

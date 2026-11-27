@@ -1,0 +1,14 @@
+
+from pathlib import Path
+import json,os,subprocess
+R=Path('/opt/pureeos-storage-recovery-20261127-r1');out={}
+for name in ['COLD_MIGRATION_LAUNCHED.json','MIGRATION_LATEST.json','COLD_MIGRATION_FAILURE.json','COLD_MIGRATION_RESULT.json']:
+ p=R/name
+ if p.exists():
+  x=json.loads(p.read_text());out[name]=x if name!='COLD_MIGRATION_RESULT.json'else {'status':x['status'],'completed':len(x['completed']),'root_available':x['root_available']}
+p=Path('/proc/411462')
+if p.exists():
+ args=[x.decode(errors='replace')for x in(p/'cmdline').read_bytes().split(b'\0')if x];out['Python411462']={'executable':args[0]if args else None,'script':args[1]if len(args)>1 and args[1]!='-c'else'<inline>','argument_count':len(args),'cgroup':(p/'cgroup').read_text(),'cwd':os.readlink(p/'cwd')}
+out['worker_unit']=subprocess.run(['systemctl','show','pureeos-cold-migration-20261127.service','-p','ActiveState,SubState,Result,MainPID'],capture_output=True,text=True,timeout=10).stdout
+out['root_available']=os.statvfs('/').f_bavail*os.statvfs('/').f_frsize
+print(json.dumps(out))

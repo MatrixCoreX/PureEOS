@@ -1,0 +1,55 @@
+{
+  "status": "PASS_PEAK_QUERY_OPTIMIZATION_SAME_CANONICAL_STATISTICS",
+  "utc": "2026-11-27T03:15:34.368362+00:00",
+  "same_output_proofs": [
+    {
+      "scope": "24h",
+      "same_complete_output": true,
+      "CPU_seconds_before": 0.12216129000000002,
+      "CPU_seconds_after": 0.11751979200000001,
+      "fixed_LIB": 3122853
+    },
+    {
+      "scope": "all_time",
+      "same_complete_output": true,
+      "CPU_seconds_before": 1.225045592,
+      "CPU_seconds_after": 0.29248229299999995,
+      "fixed_LIB": 3122853
+    }
+  ],
+  "query_plan": [
+    [
+      5,
+      0,
+      0,
+      "SCAN blocks USING INDEX block_peak_receipts_height_20261127"
+    ]
+  ],
+  "poll_seconds_before": 5,
+  "poll_seconds_after": 30,
+  "mapped_BP_PIDs_unchanged": [
+    1467929,
+    1468463,
+    1468634,
+    1472103,
+    1672361,
+    1690051,
+    1742487,
+    1893239,
+    1931251,
+    1947393,
+    1962985,
+    1987065,
+    2028669,
+    2065198,
+    2093525,
+    2322277,
+    2322795,
+    2323314,
+    2323788,
+    2324532,
+    2325324
+  ],
+  "no_DB_rows_modified": true,
+  "source_SHA256": "7200019838829f8f3b13827e308425be338696b4df0c5fb85ba0a09ecfd26c68"
+}

@@ -1,0 +1,6 @@
+{
+  "failure": "ModuleNotFoundError: replacement_policy",
+  "cause": "Offline fixture used incorrect local parent directory",
+  "source_sha256": "80c57227ba75601503048aee708b5a4f5671fe342992a504f227a332216a22c5",
+  "no_remote_execution": true
+}

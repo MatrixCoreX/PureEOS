@@ -1,0 +1,128 @@
+{
+  "status": "PASS_TEST_HISTORY_REFRESH_5SEC_NO_DATA_OR_SHARD_CHANGE",
+  "utc": "2026-11-27T03:47:57.344623+00:00",
+  "changed_indices": [
+    "aic-block-v1",
+    "aic-action-v1-000001",
+    "aic-key-history-v1",
+    "aic-action-v1-000002",
+    "aic-delta-v1-000003",
+    "aic-delta-v1-000004",
+    "aic-delta-v1-000001",
+    "aic-delta-v1-000002",
+    "aic-action-v1-000003",
+    "aic-action-v1-000004",
+    "aic-abi-v1"
+  ],
+  "index_count": 11,
+  "refresh_seconds": 5,
+  "prior_refresh_seconds": 1,
+  "changed_templates": [
+    {
+      "kind": "legacy",
+      "name": "aic-block",
+      "before_SHA256": "8b204140b56dd6b7fe60d01c2034783bd882c8b56bb3eca102da911c210a0752"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-delta",
+      "before_SHA256": "32dfefd90624ae2469341ae4d823c44780e4fb4805ebf7afa6564ed4c066c43e"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-logs",
+      "before_SHA256": "214f5352d951b654ce943bfdb88e4399bd92d4ceb91dbd13bc741becb645705c"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-gentrx",
+      "before_SHA256": "200bf0b4545d751bb36d33470ff10c958803724b50ddfc15cac899e886f1892b"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-table-proposals",
+      "before_SHA256": "53321596351461d8774023fbb1c6e58d8c67406d478b8f8192415aca5fea8325"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-action",
+      "before_SHA256": "9a020bacad1310aedc8f89888248b8e29ec510ed76245f8fde1c8fdb8c9d02ae"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-reslimits",
+      "before_SHA256": "3a1e8607580bdb676fa01714a30a6e561c5b4820cca6ce7f19ddf9f61865a350"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-perm",
+      "before_SHA256": "3999e60c96e96d1f6d0df56930efa5c440a026c83727b21f60b01430b4cd2e5e"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-table-voters",
+      "before_SHA256": "0e7e7cdbedc70785b76e2005a19fe3dfa85ae9f02c8d505e7225aa5ae40d2e49"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-table-accounts",
+      "before_SHA256": "c593dacb710e9fba34de283dfacb1ee8dfd4e2784580df7775067fc5bed41916"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-abi",
+      "before_SHA256": "773c3ad7517aa1bf61ef055e7e7eb9aa3ea880b1e4acc92afb12cbf9004c56b6"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-schedule",
+      "before_SHA256": "029f37110bda47f19dca41002c982dc5b23276c8e6d69c9dce96afb6e8ceaba0"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-userres",
+      "before_SHA256": "1872830864aa39e8915ce2b7188abc38e11f32bf3acfb4739a1756bfd4f03c01"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-trxerr",
+      "before_SHA256": "b899718d3a462acee348a4306cec351be17fa30928ee4881d6afe8d5ac6a3463"
+    },
+    {
+      "kind": "legacy",
+      "name": "aic-link",
+      "before_SHA256": "5dc56ccf230d4c14a0f1922e38370fcf0f188182b8831ce633b0cd288b1f1780"
+    }
+  ],
+  "document_counts_before": {
+    "aic-block-v1": 3126767,
+    "aic-action-v1-000001": 1018610,
+    "aic-key-history-v1": 119,
+    "aic-action-v1-000002": 1000292,
+    "aic-delta-v1-000003": 7160010,
+    "aic-delta-v1-000004": 917834,
+    "aic-delta-v1-000001": 7165280,
+    "aic-delta-v1-000002": 7115765,
+    "aic-action-v1-000003": 1000000,
+    "aic-action-v1-000004": 126875,
+    "aic-abi-v1": 16
+  },
+  "document_counts_after": {
+    "aic-block-v1": 3126771,
+    "aic-action-v1-000001": 1018610,
+    "aic-key-history-v1": 119,
+    "aic-action-v1-000002": 1000292,
+    "aic-delta-v1-000003": 7160010,
+    "aic-delta-v1-000004": 917841,
+    "aic-delta-v1-000001": 7165280,
+    "aic-delta-v1-000002": 7115765,
+    "aic-action-v1-000003": 1000000,
+    "aic-action-v1-000004": 126876,
+    "aic-abi-v1": 16
+  },
+  "cluster_health": "green",
+  "shards_and_replicas_unchanged": true,
+  "credential_exported": false,
+  "native_services_restarted": false,
+  "search_visibility_tradeoff": "New indexed records may take up to5seconds before search refresh; native block/transaction processing unchanged"
+}

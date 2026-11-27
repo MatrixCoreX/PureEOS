@@ -1,0 +1,324 @@
+{
+  "status": "PASS_24_COLD_BINDINGS_DURABLE_AND_BOOT_PERSISTENT",
+  "utc": "2026-11-27T03:41:47.119863+00:00",
+  "UUID": "70ea6543-39d3-4a8e-a453-5cb8a0f39bae",
+  "proofs": [
+    {
+      "source": "/opt/pureeos-android-wallet-20261104-r1/tools/android-sdk",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-android-wallet-20261104-r1/tools/android-sdk",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "8947c197fa452ef540f40b11b3507a9b87dfebe5cb5b2bc03391e77c9bfaea00",
+        "files": 423,
+        "logical_bytes": 3726792258
+      }
+    },
+    {
+      "source": "/opt/pureeos-keynet-20261103-r2/bps",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-keynet-20261103-r2/bps",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "c5cb0d21e2e1a0db4ff3314232a19d4bee553fd29b70467aa853adc29da963ee",
+        "files": 6744,
+        "logical_bytes": 101337956574
+      }
+    },
+    {
+      "source": "/opt/pureeos-keynet-20261103-r2/history/state-history",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-keynet-20261103-r2/history/state-history",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "c0b5ffd79732a58742855617c576df3fb6e0e4cd0ee89520866666cdb59563bc",
+        "files": 4,
+        "logical_bytes": 688601277
+      }
+    },
+    {
+      "source": "/opt/pureeos-keynet-20261103-r2/history/data",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-keynet-20261103-r2/history/data",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "836045953d6ebc41d4e2958874ad929a36632e91bf963d09f4dc86817589a235",
+        "files": 267,
+        "logical_bytes": 4409037416
+      }
+    },
+    {
+      "source": "/opt/pureeos-keynet-20261103-r2/founder",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-keynet-20261103-r2/founder",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "7d2fa65131abda64f544d8fc41af88dffa34f378af7be974d217cc52aa7afb8a",
+        "files": 301,
+        "logical_bytes": 4409106792
+      }
+    },
+    {
+      "source": "/opt/pureeos-test45-20261102-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-test45-20261102-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "ca8b2a5bb14c0cbaf1fd82437046e0ccc6729b38c519ef98cef7b5c6b3edd892",
+        "files": 27786,
+        "logical_bytes": 895865716
+      }
+    },
+    {
+      "source": "/opt/pureeos-test30-20261103-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-test30-20261103-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "0b935f5f5379c2d611ddcfc498f8a14b585411c57aa43090f42da91a52832f86",
+        "files": 21045,
+        "logical_bytes": 719901681
+      }
+    },
+    {
+      "source": "/opt/pureeos-key-v1-20261103-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-key-v1-20261103-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "d7ddc8241115b077d35c6133d6c2530abd7888047abec3c537ca97982400531c",
+        "files": 8209,
+        "logical_bytes": 52608227250
+      }
+    },
+    {
+      "source": "/opt/pureeos-key-history-20261103-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-key-history-20261103-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "32ea9a825e0a93804c1cfe63ee4d3b79fb15fc8128b25925f13ede76c80f18c0",
+        "files": 11495,
+        "logical_bytes": 1047175887
+      }
+    },
+    {
+      "source": "/opt/pureeos-system-signup-fix-20261105-r2",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-system-signup-fix-20261105-r2",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "469139e9aa1f2fa6fd9101ee59ff6544213a4a469f5b37a1118ff0c406f350ab",
+        "files": 22151,
+        "logical_bytes": 1066017172
+      }
+    },
+    {
+      "source": "/opt/pureeos-system-signup-20261105-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-system-signup-20261105-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "bc7448ffe139fe23d9b65f5223a0a3e7dd624672e59a2d7c9262085572dafde0",
+        "files": 22396,
+        "logical_bytes": 828640018
+      }
+    },
+    {
+      "source": "/opt/pureeos-keynet-20261103-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-keynet-20261103-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "e1e5de2b53d78d68c28fc9b5c41cde45eb12d66f53e8d49365d7afa2bcad518d",
+        "files": 19886,
+        "logical_bytes": 628951190
+      }
+    },
+    {
+      "source": "/opt/pureeos-system-signup-rollout-20261105-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-system-signup-rollout-20261105-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "d6b18936858ba936d464f976cdcd79b6f317a7ff66b6645e2f9273a9704210ea",
+        "files": 22032,
+        "logical_bytes": 763008958
+      }
+    },
+    {
+      "source": "/opt/pureeos-dev-account-genesis-20261105-r1/source",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-dev-account-genesis-20261105-r1/source",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "710e37142b6c3e0aba4f42252a59c0196c67e423f9f51e7caa7ad5a6e1e1639c",
+        "files": 21718,
+        "logical_bytes": 239716369
+      }
+    },
+    {
+      "source": "/opt/pureeos-dev-account-genesis-20261105-r1/source-4",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-dev-account-genesis-20261105-r1/source-4",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "609435c57fd1929f832178158fb3bc6e521c2a230e2cba8a10f0415082b491e0",
+        "files": 21718,
+        "logical_bytes": 239722395
+      }
+    },
+    {
+      "source": "/opt/pureeos-dev-account-genesis-20261105-r1/source-5",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-dev-account-genesis-20261105-r1/source-5",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "66dcaa01ce9421e16964ae9810c2ba9c4f25e36d42b2b326aaa868341aede4c7",
+        "files": 21718,
+        "logical_bytes": 239722666
+      }
+    },
+    {
+      "source": "/opt/pureeos-dev-account-genesis-20261105-r1/test-source-8",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-dev-account-genesis-20261105-r1/test-source-8",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "9ca972c6e8a4758182744648515f81678e7426b4e7fbb1fb3c0f0a9490c3e3bd",
+        "files": 21718,
+        "logical_bytes": 239722539
+      }
+    },
+    {
+      "source": "/opt/pureeos-dev-account-genesis-20261105-r1/cache",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-dev-account-genesis-20261105-r1/cache",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "629b1ac6c61ba294e9d9b913f216f9c9b0d2cdc56c2fe3f37f20205892067e9d",
+        "files": 309,
+        "logical_bytes": 294300664
+      }
+    },
+    {
+      "source": "/opt/pureeos-testnet-resilience-20261110-r1/log-archives",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-testnet-resilience-20261110-r1/log-archives",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "dd8b97d6fbb61d5b1d4719db9985e93438b0496f8324d1bf89473a08ab9810a2",
+        "files": 10,
+        "logical_bytes": 873869879
+      }
+    },
+    {
+      "source": "/opt/pureeos-explorer-fee-estimate-20261103-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-explorer-fee-estimate-20261103-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "4d88308f0e244c58e84ccc02b6ecd0f033657891025deaed6df36aa8aa27e377",
+        "files": 7973,
+        "logical_bytes": 183896811
+      }
+    },
+    {
+      "source": "/opt/pureeos-explorer-key-rate-20261104-r3",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-explorer-key-rate-20261104-r3",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "e00acaaeaf877bcd079f5f69ebd5cbe8f344d3620be0e30d5480a65f2ee662ea",
+        "files": 8044,
+        "logical_bytes": 177666108
+      }
+    },
+    {
+      "source": "/opt/pureeos-explorer-named-account-20261103-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-explorer-named-account-20261103-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "5bf7d97db410caa78787977417fbd8cc6a6d309ee006848a3407821a3c500b7f",
+        "files": 7781,
+        "logical_bytes": 169689159
+      }
+    },
+    {
+      "source": "/opt/pureeos-test30-20261103-r2",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-test30-20261103-r2",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "bce359c3210eb9dca4ae8ca97ac967cdd6737ffa28b387869f3398565c62beb0",
+        "files": 29,
+        "logical_bytes": 151330922
+      }
+    },
+    {
+      "source": "/opt/pureeos-key-atomic-ram-20261105-r1",
+      "destination": "/srv/pureeos-testnet-storage/cold/pureeos-key-atomic-ram-20261105-r1",
+      "same_mounted_inode": true,
+      "boot_binding_once": true,
+      "content_proof": {
+        "sha256": "113b381d77f807e74b2d18dce53fa7d4a25751e1053e52153f3c762b59e1e2bc",
+        "files": 3999,
+        "logical_bytes": 106625948
+      }
+    }
+  ],
+  "root_available": 35169759232,
+  "volume_available": 67137933312,
+  "new_volume_syncfs_complete": true,
+  "existing_automation_latest": {
+    "LOG_CLEANUP_LATEST.json": {
+      "status": "PASS_BOUNDED_LOG_CLEANUP",
+      "utc": "2026-11-27T03:31:01.719682+00:00",
+      "results": [
+        {
+          "program": "/usr/sbin/logrotate",
+          "rc": 0,
+          "out": "",
+          "err": ""
+        },
+        {
+          "program": "/usr/bin/journalctl",
+          "rc": 0,
+          "out": "",
+          "err": "Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/4cca4de7a3bd4d4db6c436a841f5b49a.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\n"
+        }
+      ],
+      "syslog_maxsize_MiB": 64,
+      "syslog_compressed_rotations": 5,
+      "max_age_days": 3,
+      "checks_minutes": 15,
+      "journal_archived_budget_MiB": 256,
+      "existing_journald_512MiB_global_cap_unchanged": true,
+      "filesystem_available_delta_bytes": 0,
+      "scope": "Only syslog rotation and archived journal vacuum. Currentnodeblocks/keys/configs/history/uniqueevidence untouched."
+    },
+    "GUARD_LATEST.json": {
+      "status": "NO_SAFE_OVERSIZED_TARGET",
+      "utc": "2026-11-27T03:41:21.956305+00:00",
+      "memory": {
+        "MemAvailable": 3877441536,
+        "SwapFree": 51684495360
+      },
+      "head": 3125984,
+      "LIB": 3125982,
+      "fresh_strong_votes": 21,
+      "target": null,
+      "over768MiB": {},
+      "policy": {
+        "limit_MiB": 768,
+        "emergency_MiB": 512,
+        "cooldown_seconds": 180,
+        "one_native_operation": true,
+        "historical_strikes_preserved": true
+      },
+      "bounded_read_retry_events": []
+    }
+  },
+  "journal_usage": "Archived and active journals take up 211.7M in the file system.\n"
+}

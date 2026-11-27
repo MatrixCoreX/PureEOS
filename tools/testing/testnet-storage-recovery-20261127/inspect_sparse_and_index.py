@@ -1,0 +1,6 @@
+from pathlib import Path
+import os,stat,json,sqlite3
+R=Path('/opt/pureeos-storage-recovery-20261127-r1');root=Path('/opt/pureeos-keynet-20261103-r2/bps')
+files=[p for p in root.rglob('*')if p.is_file()and not p.is_symlink()];values=[{'path':str(p),'logical':p.stat().st_size,'allocated':p.stat().st_blocks*512}for p in files];values.sort(key=lambda x:-x['logical'])
+d=sqlite3.connect('file:/opt/pureeos-devnet-20261105-r1/observed-block-statistics/canonical-receipts.sqlite?mode=ro',uri=True,timeout=15);s=json.loads((R/'PEAK_INDEX_STARTED.json').read_text());h=s['fixed_irreversible_height'];sql='SELECT height,id,time,receipts FROM blocks WHERE height<=? ORDER BY receipts DESC,height DESC LIMIT 1'
+o={'sparse_files':values[:15],'total_logical':sum(v['logical']for v in values),'total_allocated':sum(v['allocated']for v in values),'peak_at_original_fixed_height':d.execute(sql,(h,)).fetchone(),'original_peak':s['peak_before'],'plan_fixed':d.execute('EXPLAIN QUERY PLAN '+sql,(h,)).fetchall(),'plan_production':d.execute('EXPLAIN QUERY PLAN SELECT height,id,time,receipts FROM blocks ORDER BY receipts DESC,height DESC LIMIT 1').fetchall(),'current_peak':d.execute('SELECT height,id,time,receipts FROM blocks ORDER BY receipts DESC,height DESC LIMIT 1').fetchone()};d.close();print(json.dumps(o))

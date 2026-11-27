@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-27T03:55:11.661197+00:00",
+  "status": "ORIGINAL_REGISTER_ALREADY_TWO_SOURCE_IRREVERSIBLE",
+  "receipt": {
+    "transaction_id": "0ce384538c5344706bfa4f8397d3b957ab6ccad2744f01260f28696b600463a4",
+    "block_num": 3127357,
+    "block_id": "002fb83db619f3c4249c20aad2d1e6875662f4d64519106f41932df030d41918"
+  },
+  "old_stage": "SYNCHRONIZED",
+  "old_job_SHA256": "e0985f3848a8bb95cfff5d44a38c410a66a23b1cf289e42fda789ac5e7967af2",
+  "zero_signatures_or_broadcasts": true,
+  "context": {
+    "eligible": 25,
+    "policy_count": 21,
+    "threshold": 15,
+    "recent": 21,
+    "head_age": 0.140678,
+    "LIB_age": 1.140686,
+    "all_running": true,
+    "RAM": 3669041152,
+    "swap_free": 51758305280,
+    "disk": 35106578432,
+    "bank_units": 819740158,
+    "cpu_pressure60": 90.94
+  }
+}

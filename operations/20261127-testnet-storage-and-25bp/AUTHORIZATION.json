@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-27T02:36:40.412653+00:00",
+  "user_requests": [
+    "Diagnosebannednodes notbeingreplaced",
+    "Delete diskusage owned bybannednodes",
+    "If diskstillinsufficient, provisionattachedstorage usingexistingVultrkey",
+    "Handlecleanup/storage/replacementrecovery completely"
+  ],
+  "server": {
+    "instance_id": "d6daadff-285c-4074-ba1b-edd6660f1021",
+    "IP": "66.245.194.132",
+    "region": "man",
+    "plan": "vc2-4c-8gb"
+  },
+  "confirmed_blockers": {
+    "disk_available_GiB": 15.745,
+    "replacement_min_disk_GiB": 25,
+    "guardian_min_disk_GiB": 20,
+    "CPU_PSI_avg60": 82.94,
+    "replacement_CPU_PSI_max": 80
+  },
+  "storage_candidate": {
+    "type": "storage_opt",
+    "size_GB": 80,
+    "monthly_USD_cap": 2.0,
+    "same_region_required": true,
+    "live_attach_required": true,
+    "one_unique_volume_only": true,
+    "condition": "Onlyafter verifiedbanned-onlycleanup stillleaves insufficientcapacity"
+  },
+  "safety_scope": [
+    "No blanket oldcontroller rerun",
+    "Newcase journalbefore mutatingactions",
+    "No activeDBdeletion, chainreset, native/quorum/blacklistchange",
+    "Preserve independentkeys, safety, signedsingle-use packets and evidence",
+    "Newvolumeformatonly after exactcloud/device/blankness binding",
+    "Hashverified dormantdata migration; no source/dependency deletion",
+    "Resume boundedautomation without financialresubmission or unban",
+    "No newserver/CPUplanupgrade/phone/subagents"
+  ]
+}

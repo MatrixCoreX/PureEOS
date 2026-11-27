@@ -1,0 +1,632 @@
+{
+  "status": "COMPLETE_25_ELIGIBLE_TEST_BP_POOL_AND_STORAGE_RECOVERY",
+  "date": "2026-11-27",
+  "scope": "Existing4vCPU/8GiB TEST host; user requested25eligibleBPs for multi-node rotation demonstration",
+  "initial_blockers": {
+    "eligible_BPs": 21,
+    "disk_free_GiB_approx": 15.7,
+    "automatic_disk_min_GiB": 25,
+    "guardian_disk_min_GiB": 20,
+    "normal_auto_CPU_PSI60_max": 80,
+    "observed_initial_CPU_PSI60_approx": 83,
+    "ordinary_automation_was_enabled": true,
+    "prior_automatic_Sydney_replacement_completed": "2026-11-20"
+  },
+  "cleanup": {
+    "status": "PASS_FRESH_BANNED_ONLY_CLEANUP",
+    "utc": "2026-11-27T02:43:27.677822+00:00",
+    "deleted_files": 6663,
+    "owners": [
+      "anthropiclab",
+      "deepseekcore",
+      "genevacernai",
+      "minimaxcloud",
+      "moonshotlabs",
+      "stabilityhub"
+    ],
+    "deleted_unique_allocated_bytes": 1165611008,
+    "root_available_before": 16872886272,
+    "root_available_after": 18040537088,
+    "net_root_free_gain": 1167650816,
+    "active_BP_and_history_PIDs_unchanged": true,
+    "keys_safety_and_evidence_retained": true,
+    "root_still_below_replacement_25GiB": true
+  },
+  "storage": {
+    "volume": {
+      "id": "a6771134-c672-4cdd-8442-cef2f2da22ee",
+      "label": "pureeos-testnet-storage-20261127-r1",
+      "region": "man",
+      "size_gb": 80,
+      "block_type": "storage_opt",
+      "status": "active",
+      "attached_to_instance": "d6daadff-285c-4074-ba1b-edd6660f1021",
+      "cost": 2,
+      "date_created": "2026-11-27T02:44:03+00:00",
+      "mount_id": "man-a6771134c6724c"
+    },
+    "monthly_USD": 2.0,
+    "cold_roots_moved": 24,
+    "source_paths_preserved_by_bind_mounts": true,
+    "all_content_metadata_and_hardlink_proofs_verified": true,
+    "durable_flush_and_fstab_checks": "STORAGE_FINAL_AUDIT_RESULT.json",
+    "root_available_bytes": 35080007680,
+    "volume_available_bytes": 67137933312,
+    "active_native_databases_remain_on_original_root_disk": true
+  },
+  "new_nodes": [
+    {
+      "id": "genevacernai-d4aa59235dfc884c",
+      "replaces": "genevacernai",
+      "name": "genevacern11",
+      "stage": "COMPLETE",
+      "reserved_units": 140010000,
+      "create_receipt": {
+        "transaction_id": "275bae0b5e77c994a3fa3f2ab7ca60ec4b9685d92ed85a2a3af91a0143690ac0",
+        "block_num": 3126108,
+        "block_id": "002fb35c5f3c73a42ff4ab5ef3c5710d57ef33597dc3fa4cc288a0e6aa39546b"
+      },
+      "fund_receipt": {
+        "transaction_id": "29e470f10ae624f400d76dc6db876046d4f7cd9d21ad276f4121139734e43fe5",
+        "block_num": 3126121,
+        "block_id": "002fb3699dd04c16f137dd91187d1bdbc62df9d071f3a0d9081e45efb39b7aa6"
+      },
+      "register_receipt": {
+        "transaction_id": "1ce65fadda7be70158b521b6c2973bb1182973ea7eb2f6c8224cd7bd539f5e5d",
+        "block_num": 3126175,
+        "block_id": "002fb39f714951d243652e0365a35cd902dc64f4c409a48749d26a4dd1e3455f"
+      }
+    },
+    {
+      "id": "openaimodels-e64c57439a892917",
+      "replaces": "openaimodels",
+      "name": "openaimode11",
+      "stage": "COMPLETE",
+      "reserved_units": 140010000,
+      "create_receipt": {
+        "transaction_id": "6811429badc85c420253feef2f16d30c1aa8ac51e7b37d0f28238de9aba042ea",
+        "block_num": 3123907,
+        "block_id": "002faac32d72c58c89729d0d5300b25843963f8f8d274ab2be6eacde61a13e94"
+      },
+      "fund_receipt": {
+        "transaction_id": "caf6a25954b4e971b6f40667a8911cb3bb0558a1276a550a49bf66c79b91f4e6",
+        "block_num": 3124275,
+        "block_id": "002fac33d022ec407139b14632a97a9ff2e2fb340a4f8cbb7dfd0291e89c8393"
+      },
+      "register_receipt": {
+        "transaction_id": "9a33c48d4cd4cf115890fddbeb560e368958c644c59ad96885840c3e1e1a3b92",
+        "block_num": 3125273,
+        "block_id": "002fb0191983bf2e0380afa2483a6423cee7a962298bd30d9bf1f12fe8339af5"
+      }
+    },
+    {
+      "id": "anthropiclab-8a9039c2abea318a",
+      "replaces": "anthropiclab",
+      "name": "anthropicl11",
+      "stage": "COMPLETE",
+      "reserved_units": 140010000,
+      "create_receipt": {
+        "transaction_id": "968d426cce312f0ec6ad41f4f3ab0ffbdc5cf3800c9da97cb012dbf2cb427f41",
+        "block_num": 3125392,
+        "block_id": "002fb090341643de584729a533a495da5562a0ec985a64e61b8e2890a60ed14b"
+      },
+      "fund_receipt": {
+        "transaction_id": "123f4750d593696cd66a417f95f7a15c676dae4672218cf39f050c91ba76a02e",
+        "block_num": 3125405,
+        "block_id": "002fb09d36e156f5dd38c68c347e4c513b4f29e7c53e81bab4a2d9563ea70643"
+      },
+      "register_receipt": {
+        "transaction_id": "c9f38e7002d28924d7111951f55efa41ca03033eea9531f5cf444d6e7a91e2d9",
+        "block_num": 3125458,
+        "block_id": "002fb0d2d4ec5227f6f7f0a271094ae240984853c7228929bec18945df2dcc97"
+      }
+    },
+    {
+      "id": "stabilityhub-2f607d875c393a44",
+      "replaces": "stabilityhub",
+      "name": "stabilityh11",
+      "stage": "COMPLETE",
+      "reserved_units": 140010000,
+      "create_receipt": {
+        "transaction_id": "75cbdfcdda77942446e64bd46732233ab98ea7c2f28c850160b9ff27f2878305",
+        "block_num": 3126710,
+        "block_id": "002fb5b6339db3e92a48925f8fd2064d15437cd046dd0224632ef46e67648088"
+      },
+      "fund_receipt": {
+        "transaction_id": "509b5b9bff017fa4e794cceec12c50b139429f8cf4efe186a8dd19ebcc5635aa",
+        "block_num": 3126723,
+        "block_id": "002fb5c33601fdf327f470d1ff8ecd9a29b5bb2fe1153e3e58c289aa39a13974"
+      },
+      "register_receipt": {
+        "transaction_id": "0ce384538c5344706bfa4f8397d3b957ab6ccad2744f01260f28696b600463a4",
+        "block_num": 3127357,
+        "block_id": "002fb83db619f3c4249c20aad2d1e6875662f4d64519106f41932df030d41918"
+      }
+    }
+  ],
+  "bank_before_AIC": "137978.0158",
+  "bank_after_AIC": "81974.0158",
+  "bank_debit_AIC": "56004.0000",
+  "supply_unchanged_AIC": "100150000.0000",
+  "native_policy": "21/15",
+  "registered": 52,
+  "permanent_bans_retained": 26,
+  "maintenance_stopped": 1,
+  "eligible_BPs": 25,
+  "active_members": 21,
+  "standbys": 4,
+  "qualification": {
+    "status": "PASS_25_ELIGIBLE_POOL_NATIVE21_15_REAL_ROTATION_AND_VERIFIED_STANDBYS",
+    "utc": "2026-11-27T04:11:20.244899+00:00",
+    "eligible_BPs": 25,
+    "registered": 52,
+    "banned": 26,
+    "maintenance": 1,
+    "active_schedule_members": 21,
+    "standby_count": 4,
+    "active_schedule_versions_observed": [
+      3174,
+      3175,
+      3176,
+      3177
+    ],
+    "actual_new_production": {
+      "openaimode11": {
+        "block_num": 3128267,
+        "block_id": "002fbbcbfc7a68103f6c3890f87390b50c3db7868f1fd3d5f20ab63e70d412e0",
+        "timestamp": "2026-11-27T04:00:23.500",
+        "producer": "openaimode11",
+        "two_source_native_canonical_irreversible": true,
+        "search_used_only_for_discovery": true,
+        "registered_at": 3125273
+      },
+      "anthropicl11": {
+        "block_num": 3128351,
+        "block_id": "002fbc1fce5c3fc05fb09110b4a68ddef4ef677d49c4e9def309af6250b9753b",
+        "timestamp": "2026-11-27T04:01:05.500",
+        "producer": "anthropicl11",
+        "two_source_native_canonical_irreversible": true,
+        "search_used_only_for_discovery": true,
+        "registered_at": 3125458
+      }
+    },
+    "new_nodes_still_standby": {
+      "stabilityh11": {
+        "owner": "stabilityh11",
+        "rank": "340282366920918170122274326045120479760",
+        "previous_rank": "340282366920918170122274326045120479760",
+        "frozen_epoch": 0,
+        "seen_epoch": 6408,
+        "ticket": 76677,
+        "penalty_epoch": 0,
+        "zero_windows": 0,
+        "banned": 0,
+        "evidence_slots": [
+          0,
+          0,
+          0
+        ],
+        "evidence_policies": [
+          0,
+          0,
+          0
+        ],
+        "ban_final_block": 0
+      },
+      "genevacern11": {
+        "owner": "genevacern11",
+        "rank": "340282366920918170133540703193869894160",
+        "previous_rank": "340282366920918170133540703193869894160",
+        "frozen_epoch": 0,
+        "seen_epoch": 6408,
+        "ticket": 76673,
+        "penalty_epoch": 0,
+        "zero_windows": 0,
+        "banned": 0,
+        "evidence_slots": [
+          0,
+          0,
+          0
+        ],
+        "evidence_policies": [
+          0,
+          0,
+          0
+        ],
+        "ban_final_block": 0
+      }
+    },
+    "new_runtime_proofs": [
+      {
+        "name": "openaimode11",
+        "PID": "2329259",
+        "fresh_canonical_runtime": true,
+        "config_SHA256": "cf910b7667a8820496c9ef3427d3943c67089b88d350c2983720ed6312acb77f",
+        "real_safety_exists": true
+      },
+      {
+        "name": "anthropicl11",
+        "PID": "2330948",
+        "fresh_canonical_runtime": true,
+        "config_SHA256": "84daca77a35f5015346b9fd30aee1f61bb16249e6cecde562d049a4590e39159",
+        "real_safety_exists": true
+      },
+      {
+        "name": "genevacern11",
+        "PID": "2333337",
+        "fresh_canonical_runtime": true,
+        "config_SHA256": "fc62675f5b86f4f01db95d7ed3741e6b02b34bdce0756beb1e236ed14acc7e00",
+        "real_safety_exists": false
+      },
+      {
+        "name": "stabilityh11",
+        "PID": "2335020",
+        "fresh_canonical_runtime": true,
+        "config_SHA256": "21b430780dfa17edec9dd831b763e1fc8cf1cc2d857200b85821b75ad9ccd3a9",
+        "real_safety_exists": false
+      }
+    ],
+    "fresh_health_samples": [
+      {
+        "utc": "2026-11-27T04:10:21.950573+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.440832,
+        "LIB_age": 2.440841,
+        "all_running": true,
+        "RAM": 3550863360,
+        "swap_free": 51762237440,
+        "disk": 35073220608,
+        "bank_units": 819740158,
+        "cpu_pressure60": 90.0
+      },
+      {
+        "utc": "2026-11-27T04:10:27.197451+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.184077,
+        "LIB_age": 1.684086,
+        "all_running": true,
+        "RAM": 3572359168,
+        "swap_free": 51762237440,
+        "disk": 35073515520,
+        "bank_units": 819740158,
+        "cpu_pressure60": 90.38
+      },
+      {
+        "utc": "2026-11-27T04:10:32.491647+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.481842,
+        "LIB_age": 2.981851,
+        "all_running": true,
+        "RAM": 3573800960,
+        "swap_free": 51762237440,
+        "disk": 35074277376,
+        "bank_units": 819740158,
+        "cpu_pressure60": 90.35
+      },
+      {
+        "utc": "2026-11-27T04:10:37.806041+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.294149,
+        "LIB_age": 7.794157,
+        "all_running": true,
+        "RAM": 3589500928,
+        "swap_free": 51762237440,
+        "disk": 35072651264,
+        "bank_units": 819740158,
+        "cpu_pressure60": 90.86
+      },
+      {
+        "utc": "2026-11-27T04:10:43.076066+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.560856,
+        "LIB_age": 9.560864,
+        "all_running": true,
+        "RAM": 3560947712,
+        "swap_free": 51762237440,
+        "disk": 35071086592,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.13
+      },
+      {
+        "utc": "2026-11-27T04:10:48.356275+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.339395,
+        "LIB_age": 5.839404,
+        "all_running": true,
+        "RAM": 3574243328,
+        "swap_free": 51762237440,
+        "disk": 35072143360,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.38
+      },
+      {
+        "utc": "2026-11-27T04:10:53.654505+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.139408,
+        "LIB_age": 3.139416,
+        "all_running": true,
+        "RAM": 3564154880,
+        "swap_free": 51762237440,
+        "disk": 35073458176,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.73
+      },
+      {
+        "utc": "2026-11-27T04:10:58.901543+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": -0.109923,
+        "LIB_age": 5.390085,
+        "all_running": true,
+        "RAM": 3558031360,
+        "swap_free": 51762237440,
+        "disk": 35073314816,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.98
+      },
+      {
+        "utc": "2026-11-27T04:11:04.176277+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.159003,
+        "LIB_age": 1.659011,
+        "all_running": true,
+        "RAM": 3554152448,
+        "swap_free": 51762237440,
+        "disk": 35077992448,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.85
+      },
+      {
+        "utc": "2026-11-27T04:11:09.434348+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.419762,
+        "LIB_age": 1.419771,
+        "all_running": true,
+        "RAM": 3556700160,
+        "swap_free": 51762237440,
+        "disk": 35082813440,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.67
+      },
+      {
+        "utc": "2026-11-27T04:11:14.724604+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.20371,
+        "LIB_age": 1.203717,
+        "all_running": true,
+        "RAM": 3560427520,
+        "swap_free": 51762237440,
+        "disk": 35081252864,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.46
+      },
+      {
+        "utc": "2026-11-27T04:11:20.061292+00:00",
+        "eligible": 25,
+        "policy_count": 21,
+        "threshold": 15,
+        "recent": 21,
+        "head_age": 0.494117,
+        "LIB_age": 1.494126,
+        "all_running": true,
+        "RAM": 3553230848,
+        "swap_free": 51762237440,
+        "disk": 35080118272,
+        "bank_units": 819740158,
+        "cpu_pressure60": 91.46
+      }
+    ],
+    "max_head_age": 0.560856,
+    "max_LIB_age": 9.560864,
+    "min_recent_strong_votes": 21,
+    "timers": {
+      "pureeos-auto-replacement-20261119.timer": {
+        "ActiveState": "active"
+      },
+      "pureeos-stability-memory-20261116.timer": {
+        "ActiveState": "active"
+      },
+      "pureeos-stability-logs-20261116.timer": {
+        "ActiveState": "active"
+      },
+      "pureeos-history-refresh-20261127.timer": {
+        "ActiveState": "active"
+      }
+    },
+    "native_rotation_state": {
+      "version": 2,
+      "stage": 2,
+      "active": [
+        "deepseeklabs",
+        "bostonmitcs1",
+        "berlintulab2",
+        "mistralcloud",
+        "torontovectr",
+        "tencentailab",
+        "nvidiaailabs",
+        "minimaxaihub",
+        "zurichethcs1",
+        "moonshottech",
+        "bytedancelab",
+        "perplexityai",
+        "deepmindtech",
+        "alibabaailab",
+        "cohereclouds",
+        "anthropicl11",
+        "openaimode11",
+        "gptgenesisbp",
+        "canadamilaai",
+        "sydneyunsw11",
+        "parisinriaai"
+      ],
+      "target": [
+        "deepseeklabs",
+        "bostonmitcs1",
+        "berlintulab2",
+        "mistralcloud",
+        "torontovectr",
+        "tencentailab",
+        "nvidiaailabs",
+        "minimaxaihub",
+        "zurichethcs1",
+        "moonshottech",
+        "bytedancelab",
+        "perplexityai",
+        "deepmindtech",
+        "alibabaailab",
+        "cohereclouds",
+        "anthropicl11",
+        "openaimode11",
+        "gptgenesisbp",
+        "canadamilaai",
+        "sydneyunsw11",
+        "parisinriaai"
+      ],
+      "incoming": "parisinriaai",
+      "outgoing": "londonucllab",
+      "proposer_version": 3177,
+      "finalizer_generation": 3178,
+      "proposer_digest": "468cc77028fca060984f4372f82896bf12b98a4af942f8db341f0aa1801836ca",
+      "finalizer_digest": "4ef484e21d339a16a3dd2e46ea3ad531591d9164fd6c42cf5f7f79b5bdbcf97f",
+      "next_attempt_slot": 1698135770,
+      "observation_start": 1698135768,
+      "observation_end": 1698136019,
+      "produced_mask": 0,
+      "observation_block": 0,
+      "completed": 3159,
+      "stalled_windows": 5,
+      "growth_start_slot": 1694341313,
+      "capacity": 213,
+      "snapshot_capacity": 213,
+      "ranked_count": 26,
+      "snapshot_epoch": 6408,
+      "published_epoch": 6408,
+      "queue_tail": 76681,
+      "scan_end_ticket": 76680,
+      "ranking": 0,
+      "rank_started": 1,
+      "selecting": 0,
+      "rank_cursor": "340282366920918170196153272319252824592",
+      "penalty_epoch": 1,
+      "last_slot": 1698135759,
+      "window_start": 1698135756,
+      "penalty_paused": 0,
+      "window_produced": 1,
+      "window_policy": 3177,
+      "window_members": [
+        "alibabaailab",
+        "anthropicl11",
+        "berlintulab2",
+        "bostonmitcs1",
+        "bytedancelab",
+        "canadamilaai",
+        "cohereclouds",
+        "deepmindtech",
+        "deepseeklabs",
+        "gptgenesisbp",
+        "minimaxaihub",
+        "mistralcloud",
+        "moonshottech",
+        "nvidiaailabs",
+        "openaimode11",
+        "parisinriaai",
+        "perplexityai",
+        "sydneyunsw11",
+        "tencentailab",
+        "torontovectr",
+        "zurichethcs1"
+      ],
+      "pending_windows": [],
+      "failed_admissions": 14,
+      "total_banned": 26,
+      "blocked": 0,
+      "retry_outgoing": ""
+    },
+    "root_available": 35080007680,
+    "volume_available": 67137933312,
+    "qualification_limit": "The initial8minute observer passed96health samples and observed3schedule versions but stopped at its self-imposed all4-new-producers assertion. Two new nodes remain normal FIFO standbys, zero absence windows; this failure is preserved. User scope is25eligibleBPs demonstrating rotation, not simultaneous production byall25 or forced advance of the native FIFO.",
+    "no_native_rules_or_bans_or_treasury_or_supply_or_phone_changes": true,
+    "CPU_still_busy": true
+  },
+  "automation": {
+    "timers_enabled_active": {
+      "pureeos-auto-replacement-20261119.timer": "ActiveState=active\nSubState=waiting\nUnitFileState=enabled\n",
+      "pureeos-stability-memory-20261116.timer": "ActiveState=active\nSubState=waiting\nUnitFileState=enabled\n",
+      "pureeos-stability-logs-20261116.timer": "ActiveState=active\nSubState=waiting\nUnitFileState=enabled\n",
+      "pureeos-history-refresh-20261127.timer": "ActiveState=active\nSubState=waiting\nUnitFileState=enabled\n"
+    },
+    "latest_normal_auto": {
+      "status": "TARGET_FILLED",
+      "utc": "2026-11-27T04:10:28.492879+00:00",
+      "eligible": 25,
+      "bank_units": 819740158,
+      "required_bank_units": 145010000,
+      "CPU_pressure_avg60": 90.38
+    },
+    "ordinary_caps": "1newjob/hour,2/day,10lifetime,140010AIC total;500AICbank reserve; CPU80new admission/90existing stages;25GiBdisk/1GiBRAM/8GiBswap; native21/15+19strong",
+    "explicit_four_node_request": "Separate one-off four original jobs, maximum56004AIC. Original packets never replayed."
+  },
+  "optimizations": {
+    "statistics_query_CPU_seconds_before": 1.225045592,
+    "statistics_query_CPU_seconds_after": 0.292482293,
+    "statistics_refresh_seconds": 30,
+    "history_search_refresh_seconds": 5,
+    "history_reconciliation_minutes": 15,
+    "waiting_loop": "Raw PSI only during CPU wait,30second wait; full original guards only at progression,15second progression polling; completed jobs skipped"
+  },
+  "preserved_failures": [
+    "R1cold migration stopped during read-only sparse source hash; firstcompleted tree retained, R2positively reconciled allremaining trees.",
+    "Peak index created correctly; unchanged results confirmed, initial query-plan assertion failed. PIDselectors bycomm/exe refused before source/service changes; actual native processes use the bundled loader. R3qualified map-bound nativePIDs.",
+    "Overly frequent5second full CPU-wait checks consumed measurable Python/systemd CPU. R3lightweight waiting corrected this without changing any transaction or native guard.",
+    "Final registration already irreversible while CPUgate delayed receipt. Read-only two-source original-ID reconciliation closed the exact same job; zero new signatures/broadcasts.",
+    "Initial8minute observer passed96native health samples and3schedule versions but failed its self-imposed allfour-new-producers assertion. Two new nodes remained normal FIFO standbys; failure preserved in FINAL_AUDIT_FAILURE.json. Final user-scope audit separately proves25eligible pool, real rotation, two produced/two standby, fresh runtimes and zero new absence windows."
+  ],
+  "not_changed": [
+    "native/core binaries",
+    "six contract code+ABI pins",
+    "native quorum and permanent ban rules",
+    "old bans, penalties and bonds",
+    "unowned ballots or authorities",
+    "issuance/treasury/phone/privatephonefiles",
+    "CPUserver plan or extra server"
+  ],
+  "limitations": [
+    "CPU remains busy on the existing low-cost host. Ordinary automatic replacement still waits for its original resource and budget conditions.",
+    "Two new nodes have verified irreversible production; the other two were normal standbys at the final observation. No forced FIFO advance.",
+    "This is a single-host multi-process demonstration with bounded live observations, not a sustained TPS or uptime guarantee."
+  ],
+  "public_source_files": 57,
+  "completed_controllers_must_not_replay": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "READONLY_NATIVE_PRODUCTION_LOOKUP",
+  "proofs": {
+    "openaimode11": {
+      "block_num": 3128267,
+      "block_id": "002fbbcbfc7a68103f6c3890f87390b50c3db7868f1fd3d5f20ab63e70d412e0",
+      "timestamp": "2026-11-27T04:00:23.500",
+      "producer": "openaimode11",
+      "two_source_native_canonical_irreversible": true,
+      "search_used_only_for_discovery": true,
+      "registered_at": 3125273
+    },
+    "anthropicl11": {
+      "block_num": 3128351,
+      "block_id": "002fbc1fce5c3fc05fb09110b4a68ddef4ef677d49c4e9def309af6250b9753b",
+      "timestamp": "2026-11-27T04:01:05.500",
+      "producer": "anthropicl11",
+      "two_source_native_canonical_irreversible": true,
+      "search_used_only_for_discovery": true,
+      "registered_at": 3125458
+    }
+  },
+  "missing": [
+    "genevacern11",
+    "stabilityh11"
+  ]
+}

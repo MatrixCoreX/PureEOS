@@ -1,0 +1,33 @@
+{
+  "status": "PASS_VERIFIED_COLD_CHECKPOINT_AND_30GiB_RESERVE",
+  "utc": "2026-11-27T03:51:25.807383+00:00",
+  "completed_cold_trees": 24,
+  "root_available": 35116498944,
+  "verified_tree_roots": [
+    "/opt/pureeos-android-wallet-20261104-r1/tools/android-sdk",
+    "/opt/pureeos-system-signup-fix-20261105-r2",
+    "/opt/pureeos-system-signup-20261105-r1",
+    "/opt/pureeos-keynet-20261103-r1",
+    "/opt/pureeos-system-signup-rollout-20261105-r1",
+    "/opt/pureeos-dev-account-genesis-20261105-r1/source",
+    "/opt/pureeos-dev-account-genesis-20261105-r1/source-4",
+    "/opt/pureeos-dev-account-genesis-20261105-r1/source-5",
+    "/opt/pureeos-dev-account-genesis-20261105-r1/test-source-8",
+    "/opt/pureeos-dev-account-genesis-20261105-r1/cache",
+    "/opt/pureeos-testnet-resilience-20261110-r1/log-archives",
+    "/opt/pureeos-keynet-20261103-r2/bps",
+    "/opt/pureeos-explorer-fee-estimate-20261103-r1",
+    "/opt/pureeos-explorer-key-rate-20261104-r3",
+    "/opt/pureeos-explorer-named-account-20261103-r1",
+    "/opt/pureeos-test30-20261103-r2",
+    "/opt/pureeos-key-atomic-ram-20261105-r1",
+    "/opt/pureeos-keynet-20261103-r2/history/state-history",
+    "/opt/pureeos-keynet-20261103-r2/history/data",
+    "/opt/pureeos-keynet-20261103-r2/founder",
+    "/opt/pureeos-test45-20261102-r1",
+    "/opt/pureeos-test30-20261103-r1",
+    "/opt/pureeos-key-v1-20261103-r1",
+    "/opt/pureeos-key-history-20261103-r1"
+  ],
+  "remaining_archive_runs_concurrently_at_existing_bounded_priority": true
+}

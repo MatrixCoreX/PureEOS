@@ -1,0 +1,9 @@
+{
+  "status": "PASS_BOUNDED_HISTORY_REFRESH_TIMER_ENABLED",
+  "interval_minutes": 15,
+  "source_SHA256": "62f3646c9e2284511aeaeca5b35f560a0d8527cfe9c9c86c584f09371030dc73",
+  "timer": "pureeos-history-refresh-20261127.timer",
+  "CPUQuota": "5percent ofone core",
+  "no_native_restarts": true,
+  "future_indexer_template_rewrites_qualified_against_same_chain_and_cluster": true
+}

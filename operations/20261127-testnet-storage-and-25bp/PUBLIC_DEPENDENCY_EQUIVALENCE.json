@@ -1,0 +1,55 @@
+{
+  "status": "PASS_GIT_BASELINE_HELPERS_EXACT_CURRENT_DEPLOYED_PINS",
+  "files": [
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/auto_replacement.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "139cad3326044a1ee4ef0853814fd668f139c913c57f2c5e70786fd76aff7d62"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/replacement_chain.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "bf8ac2a8418b0aaf2daac4dee174efc39ede46eff816fc7deb3aa19c75541910"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/replacement_policy.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "53184b0b24c604710d8304442867d2756e0ddf8bb9205637a65e4e27beabf52f"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/replacement_runtime.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "6f8b002d4466b68df5797764624c263d68fd4109f034562a5cb6c7113b512cff"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/replacement_store.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "89d037fbc5a4ac32536675c8c94ba33986598b4dfb676108e6b43141a22a7c26"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/auto_node_entry.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "0fb2ec3f5b0b1d21dac447316de148d1f3775491a7efc5cb09e3a7f7b6d4c907"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/retired_unit_cleanup.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "adf794e9ef7b972f1278260c4f287be783be31090d7639aaee9b15e58259dbff"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/stability_guard.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "526227ebd71a8e222b843621be98c2695c4178c3684b239b49fedefd2391a5b8"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/stability_policy.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "2eb16af31bb6d4662df782b99fbd2f6aee551016c957fcc8f4eedd65b6c2ebdd"
+    },
+    {
+      "path": "tools/testing/testnet-auto-replacement-20261119/retire_banned_runtime.py",
+      "matches_deployed_reviewed_source": true,
+      "SHA256": "fd9f92e0e3d9959be882f595be38e5064cbe9e8e98bd64fdce8c91c79449eb6f"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-27T04:04:13.127636+00:00",
+  "type": "AssertionError",
+  "message": "Actual irreversible production by all four new nodes not yet demonstrated",
+  "traceback": "Traceback (most recent call last):\n  File \"/opt/pureeos-storage-recovery-20261127-r1/audit25_worker.py\", line 72, in <module>\n    try:main()\n        ^^^^^^\n  File \"/opt/pureeos-storage-recovery-20261127-r1/audit25_worker.py\", line 61, in main\n    assert len(samples)>=30 and set(produced)==new,'Actual irreversible production by all four new nodes not yet demonstrated'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Actual irreversible production by all four new nodes not yet demonstrated\n",
+  "read_only": true
+}

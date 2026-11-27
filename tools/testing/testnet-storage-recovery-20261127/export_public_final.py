@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,hashlib,subprocess,os
+R=Path('/opt/pureeos-storage-recovery-20261127-r1');names=['RESTORE25_RESULT.json','RECEIPT_AUDIT_RESULT.json','RESTORE25_READONLY_CLOSURE_STARTED.json','RESTORE25_READONLY_CLOSURE_RESULT.json','RESTORE25_R1_WAIT_CLOSED.json','RESTORE25_R2_WAIT_CLOSED.json','RESTORE25_STORAGE_READINESS.json','RESTORE25_LAST_HEALTH_WINDOW.json','COLD_MIGRATION_R2_RECONCILIATION.json','COLD_MIGRATION_RESULT.json','STORAGE_FINAL_AUDIT_RESULT.json','PEAK_OPTIMIZATION_RESULT.json','PEAK_INDEX_RECONCILED.json','HISTORY_REFRESH_RESULT.json','HISTORY_REFRESH_TIMER_RESULT.json','HISTORY_REFRESH_LATEST.json','AUDIT25_LATEST.json','FINAL_AUDIT_RESULT.json','FINAL_AUDIT_FAILURE.json','DEMO_FINAL_AUDIT_RESULT.json','ADDITIONAL_PRODUCTION_PROOFS.json']
+o={n:json.loads((R/n).read_text())for n in names if(R/n).exists()}
+o['ongoing_timer_states']={u:subprocess.run(['systemctl','show',u,'-p','ActiveState,SubState,UnitFileState'],capture_output=True,text=True,timeout=10).stdout for u in ['pureeos-auto-replacement-20261119.timer','pureeos-stability-memory-20261116.timer','pureeos-stability-logs-20261116.timer','pureeos-history-refresh-20261127.timer']}
+A=Path('/opt/pureeos-testnet-cpu-stability-20261119-r1');o['normal_auto_latest']=json.loads((A/'AUTO_REPLACEMENT_LATEST.json').read_text());o['root_available']=os.statvfs('/').f_bavail*os.statvfs('/').f_frsize;o['volume_available']=os.statvfs('/srv/pureeos-testnet-storage').f_bavail*os.statvfs('/srv/pureeos-testnet-storage').f_frsize
+print(json.dumps(o))

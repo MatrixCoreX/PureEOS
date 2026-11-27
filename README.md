@@ -3,6 +3,7 @@
 
 > **PureEOS TEST 1.0.0-test.1 — 4 vCPU / 8 GB-class test-only prerelease. 独立测试版。**
 > 使用、参数对照和隔离目录说明见 [TEST guide](docs/TEST_LOW_COST.md)。下方正式版要求不适用于带 PUREEOS_TEST_BUILD 的测试二进制。
+> 2026-11-27：恢复25个可用BP（21在岗、4候补），新增80GB归档盘并清理旧节点残留，优化统计/历史刷新与补位等待。见[实际核验与限制](operations/20261127-testnet-storage-and-25bp/REPORT.zh-CN.md)；一次性控制器均已完成，禁止重放。
 > 2026-11-19：测试网线程优化、自动封禁清理与相似名字补位脚本已部署；测试银行 15 万 AIC 补款及原代币合约恢复已完成。见[线程与补位报告](operations/20261119-testnet-auto-replacement/REPORT.json)和[补款完成报告](operations/20261119-testnet-bank-topup-review/execution/FINAL_REPORT.zh-CN.md)；保留原资源门槛，已完成的一次性控制器禁止重放。
 > 2026-11-16 测试网恢复与稳定性优化：25 BP＋历史源，新增受保护的内存回收和日志清理。见[中文报告](operations/20261116-testnet-stability/REPORT.zh-CN.md) / [English report](operations/20261116-testnet-stability/REPORT.en.md)。该目录的一次性恢复及资金脚本已执行完成，禁止重放。
 

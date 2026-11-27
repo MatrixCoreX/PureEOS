@@ -1,0 +1,11 @@
+{
+  "status": "PASS_R1_WAIT_ONLY_NO_CASE_RESERVATION_OR_FINANCIAL_ACTION",
+  "utc": "2026-11-27T03:34:43.525762+00:00",
+  "old_latest": {
+    "utc": "2026-11-27T03:34:34.829108+00:00",
+    "status": "WAIT_VERIFIED_COLD_MIGRATION"
+  },
+  "reason": "Completed14 byte-verified cold trees already provide30GiB root reserve; remaining archive may continue under its existing low priority while sequential BP steps keep all original per-stage guards",
+  "original_controller_retained": true,
+  "financial_state_machine_suffix_exact": true
+}
