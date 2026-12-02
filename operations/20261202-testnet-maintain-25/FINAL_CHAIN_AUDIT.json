@@ -1,0 +1,99 @@
+{
+  "utc": "2026-12-02T12:00:29.280700+00:00",
+  "context": {
+    "eligible": 25,
+    "policy_count": 21,
+    "threshold": 15,
+    "recent": 21,
+    "head_age": 0.401741,
+    "LIB_age": 12.401752,
+    "all_running": true,
+    "RAM": 2521899008,
+    "swap_free": 50170408960,
+    "disk": 31113478144,
+    "bank_units": 259700158,
+    "cpu_pressure60": 92.49
+  },
+  "registered": 56,
+  "banned": 30,
+  "maintenance": [
+    "montrealmila"
+  ],
+  "jobs_completed": 9,
+  "remaining_lifetime_replacements": 1,
+  "debited_units_for_three_replacements": 420030000,
+  "receipts": [
+    {
+      "replaces": "mistralcloud",
+      "name": "mistralclo11",
+      "stage": "create",
+      "transaction_id": "643aa75ccea99083f94b3504cdf84f8ee3bf5ef6754f82aa2186910cc2ee1103",
+      "block_num": 4048735,
+      "block_id": "003dc75f6bbbe4ce56dd4ff99afac0d4cfe586fa577caed49dda1636eb0dcd4a"
+    },
+    {
+      "replaces": "mistralcloud",
+      "name": "mistralclo11",
+      "stage": "fund",
+      "transaction_id": "6374c69d4807a1da944194d22885854a75781d6e9cb86957e317895f9eab1d01",
+      "block_num": 4048815,
+      "block_id": "003dc7af7da83d7882afcf779897e7c03eb74904102d39c02e869dae21533e91"
+    },
+    {
+      "replaces": "mistralcloud",
+      "name": "mistralclo11",
+      "stage": "register",
+      "transaction_id": "9d6fe0cd756a76cd9953ae2d3b7e793bd1c569a5cbdd40da629a1d7682923407",
+      "block_num": 4049392,
+      "block_id": "003dc9f010b8391ae7d7ff78460bb8cfbe464da8d7b6f1bf7851ab37aa012150"
+    },
+    {
+      "replaces": "parisinriaai",
+      "name": "parisinria11",
+      "stage": "create",
+      "transaction_id": "d12300fc1b1dfa91c00bf126d87d0d252dd72a6fdf73885e4ca4b089cff42d55",
+      "block_num": 4047094,
+      "block_id": "003dc0f6c44a3474cf274d74e61574da78e2a36b190d9d3d9e5016f2299abc01"
+    },
+    {
+      "replaces": "parisinriaai",
+      "name": "parisinria11",
+      "stage": "fund",
+      "transaction_id": "d6b900cec5b696031c9566798cceb078b861b13db8f6b92f8e45b505e0fd99c4",
+      "block_num": 4047173,
+      "block_id": "003dc14544310ddb02eb02c7d15a1e95f38271a2e3b5aadda390c31ec38d17dc"
+    },
+    {
+      "replaces": "parisinriaai",
+      "name": "parisinria11",
+      "stage": "register",
+      "transaction_id": "2a3c3be41231e6ad14a0d99f51846683d979ac7d6c1434d3ddc0a874b8c17b19",
+      "block_num": 4047376,
+      "block_id": "003dc210cdb51e5995f2ada9d36041bc96c747354aa3ad184be6da572f136b7f"
+    },
+    {
+      "replaces": "seoulkaistai",
+      "name": "seoulkaist11",
+      "stage": "create",
+      "transaction_id": "b5810a30f6c6ee05eaef89f4dc67d76922bb6f76f3d9daae0d6435ae686844c5",
+      "block_num": 4047615,
+      "block_id": "003dc2ff22e89d69f9a7030fa8c4102e9e6bb07abc36547520e71b45153cf3de"
+    },
+    {
+      "replaces": "seoulkaistai",
+      "name": "seoulkaist11",
+      "stage": "fund",
+      "transaction_id": "20e1af90f9f0edce9e4fd9078d70eb70b48e83c725b1e60ace189c8910a32f6f",
+      "block_num": 4047694,
+      "block_id": "003dc34eaf72642f1352e84bb7c150c85f9097d92a6897f771f437321ff4f276"
+    },
+    {
+      "replaces": "seoulkaistai",
+      "name": "seoulkaist11",
+      "stage": "register",
+      "transaction_id": "4b546fec96f396fd7e8d84c720ed13fc28380d6b00d2ef49f89b379cfb36a028",
+      "block_num": 4047897,
+      "block_id": "003dc4197b135888c7cca252815c2aad8850d5f1ad29a236c31489d7636f92c9"
+    }
+  ]
+}

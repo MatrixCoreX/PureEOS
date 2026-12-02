@@ -1,0 +1,18 @@
+{
+  "status": "PASS_RETIRED_SWEEP",
+  "utc": "2026-12-02T12:00:30.627932+00:00",
+  "deleted_files": 6210,
+  "root_bytes": 695201792,
+  "external_bytes": 289988608,
+  "banned_count": 30,
+  "owners": {
+    "mistralcloud": 329338880,
+    "parisinriaai": 315662336,
+    "seoulkaistai": 340189184
+  },
+  "stopped_unbanned_mapped": [],
+  "maintenance_excluded": [
+    "montrealmila"
+  ],
+  "active_pids_unchanged": true
+}

@@ -1,0 +1,74 @@
+{
+  "producer_summary": {
+    "HTTP": 200,
+    "body": {
+      "schema_version": 1,
+      "chain_id": "09f10e504b67f8c6fd519c8d310c8285172c1c603461d97e612ba0f6380de532",
+      "generated_at": "2026-12-02T12:01:08.589997+00:00",
+      "head": 4049529,
+      "LIB": 4049507,
+      "available": true,
+      "system_code_hash": "b591ca661e8256b7d1c7370fe11e5825427c98b4f84eceb3cdf735c06e5e8170",
+      "registered_bp_count": 56,
+      "eligible_bp_count": 25,
+      "published_candidate_count": 25,
+      "active_producer_count": 21,
+      "permanent_blacklist_count": 30,
+      "maintenance_excluded_count": 1,
+      "maintenance_active_count": 1,
+      "maintenance_pending_count": 0,
+      "rotation_capacity": 213,
+      "next_capacity": 214,
+      "next_capacity_slot": "1699150091",
+      "next_capacity_estimated_at": "2026-12-03T01:04:05.500+00:00",
+      "count_scope": "All native producer/candidate/maintenance rows; pagination complete; no online-process or history-node count",
+      "eligible_scope": "Active registration, positive integer votes and usable producer/finalizer keys (valid rank), excluding permanent bans and non-normal maintenance; candidate admission still follows ranking snapshots"
+    }
+  },
+  "reader": {
+    "HTTP": 200,
+    "body": {
+      "server_version": "42dda604",
+      "chain_id": "09f10e504b67f8c6fd519c8d310c8285172c1c603461d97e612ba0f6380de532",
+      "head_block_num": 4049535,
+      "last_irreversible_block_num": 4049510,
+      "last_irreversible_block_id": "003dca661298919e5fc77c840183de18148f1cbac0fc6742f06556daad70831d",
+      "head_block_id": "003dca7f730938c8f5db7e7d1e65f279e46977778af3e18b4fcd775155d4c786",
+      "head_block_time": "2026-12-02T12:01:11.500",
+      "head_block_producer": "cohereclouds",
+      "virtual_block_cpu_limit": 800000000,
+      "virtual_block_net_limit": 1048576000,
+      "block_cpu_limit": 800000,
+      "block_net_limit": 1048576,
+      "server_version_string": "v1.0.0-test.2-dev",
+      "fork_db_head_block_num": 4049535,
+      "fork_db_head_block_id": "003dca7f730938c8f5db7e7d1e65f279e46977778af3e18b4fcd775155d4c786",
+      "server_full_version_string": "v1.0.0-src-42dda604af169845b9ea9b9835fe0d25ecc126a8 / TEST 30-minute governance 20261103-dev",
+      "total_cpu_weight": "6733944520",
+      "total_net_weight": 266620000,
+      "earliest_available_block_num": 1,
+      "last_irreversible_block_time": "2026-12-02T12:00:57.500"
+    }
+  },
+  "history_health": {
+    "HTTP": 200,
+    "body": [
+      {
+        "service": "StateHistory",
+        "status": "OK"
+      },
+      {
+        "service": "RabbitMq",
+        "status": "OK"
+      },
+      {
+        "service": "NodeosRPC",
+        "status": "OK"
+      },
+      {
+        "service": "Elasticsearch",
+        "status": "OK"
+      }
+    ]
+  }
+}
