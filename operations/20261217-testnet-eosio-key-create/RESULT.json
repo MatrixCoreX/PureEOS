@@ -1,0 +1,70 @@
+{
+  "audit_irreversible_block": 23086,
+  "chain_id": "f5cd2ed4b5f95eded10d074c9c940944deb3e43bebf0bd29c23ee7b42d5308ba",
+  "contract": "eosio.key",
+  "execute_after": "2026-12-17T04:50:48.000",
+  "execution_broadcasts": 1,
+  "execution_receipt": {
+    "block_id": "00005780a41e2be20b3283078efe78fe72dc15a65b360ed21ed143a9ba1da2f6",
+    "block_num": 22400,
+    "timestamp": "2026-12-17T04:51:06.000",
+    "transaction_id": "f8886a421380bb989dbbec0f223407adb358d37f14c5cc8a6ee7559c55174fa4"
+  },
+  "fee_token_supply": {
+    "issuer": "eosio",
+    "max_supply": "2100000000.0000 AIC",
+    "supply": "100000000.0000 AIC"
+  },
+  "native_source_verification": {
+    "18081": {
+      "abi_hash": "83b0c49b82492d50ca72fd34e66cc879ba150fc7630ac780e372dcfaf2f4244c",
+      "active_code_only": true,
+      "code_hash": "cdfe0f44383a356cba98b71695fca8734424e1a19a80f3a5c0d48e7cb3cbfb43",
+      "initialized_asset": "4,AIC",
+      "nonprivileged": true,
+      "owner_sealed": true,
+      "ram_quota": 2239510,
+      "ram_usage": 1797875
+    },
+    "18100": {
+      "abi_hash": "83b0c49b82492d50ca72fd34e66cc879ba150fc7630ac780e372dcfaf2f4244c",
+      "active_code_only": true,
+      "code_hash": "cdfe0f44383a356cba98b71695fca8734424e1a19a80f3a5c0d48e7cb3cbfb43",
+      "initialized_asset": "4,AIC",
+      "nonprivileged": true,
+      "owner_sealed": true,
+      "ram_quota": 2239510,
+      "ram_usage": 1797875
+    }
+  },
+  "proposal_id": 1,
+  "proposal_receipt": {
+    "block_id": "0000494eb75cbd1731db03a71026f273aaa76ff5638f470d7d9ff451c2508c74",
+    "block_num": 18766,
+    "timestamp": "2026-12-17T04:20:48.000",
+    "transaction_id": "86c4fbf783aadac59f5155a56c9e3a4a74458531b66d7ae9baf9a5e7c1e89131"
+  },
+  "ram_payer": "gptgenesisbp",
+  "ram_payment": "3.4438 AIC",
+  "receipt_reconciliation": "Original transaction identified by the irreversible native completion time and verified in the same full block on both native nodes. No new signature or submission during reconciliation.",
+  "required_vetoes": 17,
+  "review_document_hash": "1f6ae7184f3382d8904875584f2fe4e6e5626931a36c4513da64bd0d1223d391",
+  "review_seconds": 1800,
+  "signer_exit_status": {
+    "execute": 0,
+    "propose": 0
+  },
+  "sponsor_balance_after_atoms": 58865562,
+  "status": "DEPLOYED_IRREVERSIBLE",
+  "trace_block_hint": 22388,
+  "veto_count": 0,
+  "public_rpc_verification": {
+    "base_url": "https://aic-test.matrixai.one/api/v1/chain/",
+    "get_account_http_status": 200,
+    "get_raw_abi_http_status": 200,
+    "get_assets_table_http_status": 200,
+    "account_name": "eosio.key",
+    "initialized_asset": "4,AIC",
+    "hashes_match_review": true
+  }
+}
