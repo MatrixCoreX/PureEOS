@@ -1,0 +1,32 @@
+{
+  "chain_id": "f5cd2ed4b5f95eded10d074c9c940944deb3e43bebf0bd29c23ee7b42d5308ba",
+  "target": "eosio.key",
+  "native_proposal_type": "system_account_creation",
+  "authority_version": 2,
+  "developer": "eosio.dev",
+  "ram_payer": "gptgenesisbp",
+  "ram_payment_atoms": 34438,
+  "ram_payment": "3.4438 AIC",
+  "ram_market_reference": {
+    "base_bytes": 66986574835,
+    "quote_atoms": 1025870236,
+    "estimated_required_bytes": 1858933
+  },
+  "system_code_hash": "b591ca661e8256b7d1c7370fe11e5825427c98b4f84eceb3cdf735c06e5e8170",
+  "fee_token_code_hash": "f8c5fbfb14bbab7da4f5bd3cb04a2a8967c5e0d39f5794eb12768a13e1375d0c",
+  "review_seconds": 1800,
+  "expected_proposal_id": 1,
+  "sha256": {
+    "eosio.key.wasm": "cdfe0f44383a356cba98b71695fca8734424e1a19a80f3a5c0d48e7cb3cbfb43",
+    "eosio.key.raw.abi": "83b0c49b82492d50ca72fd34e66cc879ba150fc7630ac780e372dcfaf2f4244c",
+    "eosio.key.abi": "88f5265c2be8e6233917d2c214c14810b49a2460b457694060b1ea110b4200cf",
+    "INIT.json": "f06e7532384846e33dfc61085de581e0a3e4c5497c59f205e615db22be2a4d66",
+    "INIT.bin": "e59684439c1fdbe38f3afc80397791d49ac1524a11939d138f3511ce5e952e48"
+  },
+  "account_authority": {
+    "owner": "sealed",
+    "active": "code-only",
+    "privileged": false
+  },
+  "scope": "Create and initialize eosio.key on this TEST chain using the last verified contract and ABI from the prior TEST deployment."
+}

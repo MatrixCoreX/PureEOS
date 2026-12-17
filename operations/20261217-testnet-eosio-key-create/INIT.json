@@ -1,0 +1,18 @@
+{
+  "chain_id": "f5cd2ed4b5f95eded10d074c9c940944deb3e43bebf0bd29c23ee7b42d5308ba",
+  "deployment": "89e4d2fc40b79bae7aa16191acfcb44a1b70cdb2f17675c978f3eef405f6c689",
+  "fee_contract": "eosio.token",
+  "fee_symbol": "4,AIC",
+  "system_hash": "b591ca661e8256b7d1c7370fe11e5825427c98b4f84eceb3cdf735c06e5e8170",
+  "policy": {
+    "minimum_fee": 100,
+    "unit_fee": 10,
+    "new_row_fee": 500,
+    "maximum_multiplier_bps": 100000,
+    "epoch_seconds": 1,
+    "max_wallets": 1000,
+    "max_balances": 4000,
+    "max_assets": 32,
+    "max_native_payers": 1000
+  }
+}
