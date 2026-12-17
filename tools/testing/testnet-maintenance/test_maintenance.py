@@ -58,12 +58,10 @@ class MaintenanceTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             boot = Path(tmp) / "boot"
             boot.write_text("current-boot")
-            # Use the real lock behavior with an isolated temporary path.
-            lock = Path(tmp) / "host.lock"
             root = {"available": 9, "capacity": 100}
             with (
                 patch.object(remote, "BOOT_ID", boot),
-                patch.object(remote, "Path", return_value=lock),
+                patch.object(remote, "REBUILD_ROOT", Path(tmp)),
                 patch.object(remote, "disk_snapshot", return_value={"root": root}),
                 patch.object(remote, "usage_threshold", return_value=90),
                 patch.object(remote, "command") as command,

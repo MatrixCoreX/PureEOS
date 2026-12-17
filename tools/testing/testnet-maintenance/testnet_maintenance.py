@@ -42,8 +42,8 @@ def read_host(args):
     return json.loads(result.stdout)
 
 
-def fresh(info, now):
-    if info.get("chain_id") != remote.CHAIN_ID:
+def fresh(info, now, chain_id=remote.CHAIN_ID):
+    if info.get("chain_id") != chain_id:
         return False
     head = datetime.datetime.fromisoformat(info["head_block_time"].replace("Z", "+00:00"))
     if head.tzinfo is None:
@@ -61,15 +61,15 @@ def sample_advances(previous, current):
     )
 
 
-def public_status():
+def public_status(chain_id):
     request = urllib.request.Request(PUBLIC_SITE + "/", headers={"User-Agent": remote.USER_AGENT})
     with urllib.request.urlopen(request, timeout=8) as page:
         if page.status != 200 or b"<html" not in page.read(8192).lower():
             raise ValueError("Public explorer did not return HTML")
-    reader = remote.rpc(PUBLIC_SITE + "/api")
-    writer = remote.rpc(PUBLIC_SITE + "/rpc")
+    reader = remote.rpc(PUBLIC_SITE + "/api", chain_id)
+    writer = remote.rpc(PUBLIC_SITE + "/rpc", chain_id)
     now = datetime.datetime.now(datetime.timezone.utc)
-    if not (fresh(reader, now) and fresh(writer, now)):
+    if not (fresh(reader, now, chain_id) and fresh(writer, now, chain_id)):
         raise ValueError("A public RPC source is still stale")
     request = urllib.request.Request(
         PUBLIC_SITE + "/history/v2/health", headers={"User-Agent": remote.USER_AGENT}
@@ -95,15 +95,16 @@ def wait_for_network(args, previous_boot=None):
         try:
             last = read_host(args)
             sources = last["interfaces"]
+            chain_id = last["chain_id"]
             now = datetime.datetime.now(datetime.timezone.utc)
             if previous_boot is not None and last["boot_id"] == previous_boot:
                 raise ValueError("The original boot is still running")
-            if not all(fresh(sample, now) for sample in sources.values()):
+            if not all(fresh(sample, now, chain_id) for sample in sources.values()):
                 raise ValueError("A native chain source is unavailable or stale")
             if last_progress and all(
                 sample_advances(last_progress[role], sample) for role, sample in sources.items()
             ):
-                return {"status": "VERIFIED", "host": last, "public": public_status()}
+                return {"status": "VERIFIED", "host": last, "public": public_status(chain_id)}
             if last_progress is None:
                 last_progress = sources
             reason = "waiting for head and irreversible blocks to advance on both sources"
