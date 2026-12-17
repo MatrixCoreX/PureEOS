@@ -10,11 +10,11 @@ import sys
 import urllib.request
 
 HOST = "pureeos-test45-20261102-ac0414"
-CHAIN_ID = "09f10e504b67f8c6fd519c8d310c8285172c1c603461d97e612ba0f6380de532"
+CHAIN_ID = "6c2c8e4a013bfa4846f43622b7c3bf83139050667401e1b39121b7908a2f54a7"
 VOLUME = "/srv/pureeos-testnet-storage"
 VOLUME_UUID = "70ea6543-39d3-4a8e-a453-5cb8a0f39bae"
 LOG_SERVICE = "pureeos-stability-logs-20261116.service"
-FOUNDER_CONFIG = Path("/opt/pureeos-devnet-20261105-r1/founder/config/config.ini")
+PRODUCER_CONFIG = Path("/opt/pureeos-testnet-20261217-v2/producer/config/config.ini")
 BOOT_ID = Path("/proc/sys/kernel/random/boot_id")
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -44,8 +44,8 @@ def space(path):
 
 
 def usage_threshold():
-    # The native default applies when the founder configuration has no override.
-    for line in FOUNDER_CONFIG.read_text().splitlines():
+    # The native default applies when the producer configuration has no override.
+    for line in PRODUCER_CONFIG.read_text().splitlines():
         key, _, value = line.partition("=")
         if key.strip() == "resource-monitor-space-threshold":
             return int(value.split("#")[0].strip())
@@ -78,7 +78,7 @@ def get_status():
     result = {**disk_snapshot(), "boot_id": BOOT_ID.read_text().strip()}
     result["reported_utc"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
     result["interfaces"] = {}
-    for role, port in (("founder", 8888), ("history_reader", 8890)):
+    for role, port in (("producer", 8888), ("reader", 8890)):
         try:
             state = rpc(f"http://127.0.0.1:{port}")
         except (OSError, ValueError, KeyError) as exc:

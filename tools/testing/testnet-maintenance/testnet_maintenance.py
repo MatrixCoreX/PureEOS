@@ -8,6 +8,7 @@ from pathlib import Path
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from uuid import UUID
 
@@ -73,10 +74,16 @@ def public_status():
     request = urllib.request.Request(
         PUBLIC_SITE + "/history/v2/health", headers={"User-Agent": remote.USER_AGENT}
     )
-    with urllib.request.urlopen(request, timeout=8) as history:
-        if history.status != 200 or not isinstance(json.load(history), dict):
-            raise ValueError("Public history health check failed")
-    return {"home_http": 200, "reader": reader, "writer": writer, "history_http": 200}
+    result = {"home_http": 200, "reader": reader, "writer": writer}
+    # History indexing is optional for the fresh one-producer network.
+    try:
+        with urllib.request.urlopen(request, timeout=8) as history:
+            result["history_http"] = history.status
+    except urllib.error.HTTPError as exc:
+        result["history_http"] = exc.code
+    except OSError as exc:
+        result["history_error"] = str(exc)
+    return result
 
 
 def wait_for_network(args, previous_boot=None):
